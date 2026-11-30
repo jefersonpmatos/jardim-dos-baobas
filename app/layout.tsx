@@ -83,7 +83,14 @@ export default function RootLayout({
     >
       <body className="bg-background">
         <script type="application/ld+json" />
-        <ThemeProvider>{children}</ThemeProvider>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="light"
+          forcedTheme="light"
+          enableSystem={false}
+        >
+          {children}
+        </ThemeProvider>
       </body>
     </html>
   )
