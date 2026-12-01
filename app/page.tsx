@@ -36,7 +36,7 @@ export default function Page() {
         <StructureSection />
         <GallerySection />
         <VideoSection />
-        <TeamSection />
+        {/* <TeamSection /> */}
         <TestimonialsSection />
         <FaqSection />
         <CtaSection />

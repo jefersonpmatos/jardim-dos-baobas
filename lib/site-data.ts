@@ -126,8 +126,8 @@ export const MANIFESTO_DATA = {
   title: "A Escola e a Pedagogia Waldorf",
   subtitle: "Tempo para crescer com calma",
   paragraphs: [
-    "Localizado em Campina Grande, o Jardim dos Baobás é um espaço dedicado ao desenvolvimento integral da infância. Guiados pela pedagogia Waldorf, enxergamos cada criança por inteiro — respeitando seu tempo, suas emoções e sua forma única de descobrir o mundo.",
-    "Assim como o baobá cria raízes profundas para florescer com força, preparamos o terreno para que cada fase da infância seja vivida com plenitude, despertando o pensar claro, o sentir verdadeiro e a vontade de agir no mundo.",
+    "Localizado em Campina Grande, o Jardim dos Baobás é um espaço dedicado ao cuidado e ao desenvolvimento integral da infância. Guiados pela Pedagogia Waldorf, acolhemos cada criança por inteiro — respeitando seu ritmo, suas emoções e sua forma única de descobrir o mundo.",
+    "Assim como o baobá cria raízes profundas antes de crescer com força, preparamos a base para que cada fase seja vivida sem pressa, cultivando o pensar claro, o sentir verdadeiro e a vontade de agir no mundo.",
   ],
   ctaLabel: "Conhecer a pedagogia Waldorf",
   ctaTarget: SCHOOL_INFO.whatsappUrl,
@@ -140,12 +140,12 @@ export const ROUTINE_DATA = {
   items: [
     {
       icon: "sun",
-      title: "Expande",
+      title: "Expirar",
       text: "O brincar livre aproxima as crianças da natureza, estimulando a descoberta, o movimento e o cuidado com a terra. Elas exploram o mundo com liberdade, curiosidade e autonomia.",
     },
     {
       icon: "stars",
-      title: "Inspira",
+      title: "Inspirar",
       text: "Momentos de foco, calma e presença. Envolvem rodas de música, contação de histórias, almoço tranquilo e trabalhos manuais como pintura em aquarela, costura e preparo artesanal de pão.",
     },
     {
@@ -163,14 +163,14 @@ export const STRUCTURE_DATA = {
   schedulesTitle: "Horários Flexíveis",
   schedules: [
     { label: "Manhã", time: "8h às 12h" },
-    { label: "Estendido", time: "8h às 14h" },
+    { label: "Manhã Estendida", time: "8h às 14h" },
     { label: "Integral", time: "8h às 17h" },
   ] satisfies ScheduleSlot[],
   highlights: [
     {
       icon: "users",
       title: "Turmas Reduzidas",
-      text: "Máximo de 12 alunos por turma",
+      text: "Máximo de 15 alunos por turma",
     },
     {
       icon: "home",
@@ -186,46 +186,52 @@ export const GALLERY_DATA = {
   autoplayDelayMs: 3000,
   photos: [
     {
-      src: "/aniversario.jpeg",
-      alt: "Evento de aniversário da escola aberto para as famílias",
+      src: "espaco-jardim.png",
+      alt: "Espaço do jardim da escola com brinquedos e plantas",
       caption:
-        "Comemoração de aniversário da escola com as famílias, promovendo integração e celebração",
+        "Espaço do jardim da escola, com terra, plantas e brinquedos que incentivam a exploração e o contato com a natureza",
+    },
+    {
+      src: "espaco-jardim-2.png",
+      alt: "Sala da turma do Jardim com brinquedos de madeira e cozinha adaptada a altura das crianças",
+      caption:
+        " Sala da turma do Jardim, com brinquedos de madeira e cozinha adaptada à altura das crianças, promovendo autonomia e aprendizado prático",
     },
     {
       src: "/trilha.jpeg",
       alt: "Trilha ecológica com as crianças",
       caption:
-        "Trilha ecológia com as crianças, explorando a natureza e aprendendo sobre o meio ambiente",
-    },
-    {
-      src: "colheita.jpeg",
-      alt: "Colheita de alimentos na horta da escola",
-      caption:
-        "Colheita de milho que as próprias crianças plantaram e cuidaram",
+        "Trilha ecológia, explorando a natureza e aprendendo sobre o meio ambiente",
     },
     {
       src: "sao-joao-2.jpeg",
       alt: "Festa junina com as crianças",
       caption:
-        "Festa junina da escola, com comidas típicas, danças e brincadeiras tradicionais",
+        "Festa junina, com comidas típicas, danças e brincadeiras tradicionais",
     },
     {
-      src: "dia-da-arvore.jpeg",
-      alt: "Dia da árvore com as crianças",
+      src: "contar-historias.jpeg",
+      alt: "Crianças sentadas em roda ouvindo uma história contada por um professor",
       caption:
-        "Dia da árvore, com atividades de plantio e cuidado com a natureza",
+        "Contação de histórias, estimulando a imaginação e o gosto pela leitura",
     },
     {
-      src: "lanche.jpeg",
-      alt: "Lanche saudável com as crianças",
+      src: "pao.png",
+      alt: "Crianças preparando pão na cozinha da escola",
       caption:
-        "Lanche saudável preparado na própria cozinha da escola, com alimentos frescos e orgânicos",
+        "Preparação de pão, promovendo habilidades práticas e trabalho em equipe",
     },
     {
-      src: "dia-dos-ventos.jpeg",
-      alt: "Dia dos ventos com as crianças",
+      src: "primavera.png",
+      alt: "Preparação de coroas de flores para a primavera",
       caption:
-        "Dia dos ventos, com atividades de construção e empinamento de pipas, promovendo diversão e aprendizado sobre o vento",
+        "Preparação de coroas de flores para celebrar a chegada da primavera.",
+    },
+    {
+      src: "pintura.png",
+      alt: "Crianças pintando parede com tinta ecológica feita de terra e água",
+      caption:
+        "Pintura com tinta ecológica feita de terra e água, incentivando a expressão artística e a consciência ambiental",
     },
   ] satisfies SchoolPhoto[],
 }
@@ -313,12 +319,20 @@ export const FAQ_DATA = {
   subtitle: "Tire as dúvidas mais comuns antes de nos visitar.",
   items: [
     {
+      q: "A escola é autorizada pelo MEC?",
+      a: "Sim. Somos devidamente regulamentados e seguimos todas as diretrizes do MEC e da BNCC. Além disso, a Pedagogia Waldorf é uma abordagem com mais de 100 anos de história, consolidada em dezenas de países e reconhecida pela UNESCO (ONU) por sua excelência na formação humana.",
+    },
+    {
       q: "A partir de que idade vocês recebem?",
-      a: "A partir de 19 meses até 5 anos.",
+      a: "A partir de 19 meses até 5 anos (ou 6 anos completos a partir de 1º de abril, seguindo a data de corte do MEC para a Educação Infantil).",
+    },
+    {
+      q: "As turmas são divididas por idade como Maternal 1, 2 e 3 ou Jardim 1,2, e 3?",
+      a: "Não. Temos apenas duas turmas: o Maternal (19 meses a 3 anos) e o Jardim (4 a 5 anos). Essa convivência entre idades próximas evita comparações rígidas e traz muitos benefícios: os menores aprendem por imitação, enquanto os maiores desenvolvem empatia, paciência e senso de cuidado.",
     },
     {
       q: "Como funciona a adaptação?",
-      a: "É gradual e respeita o ritmo da criança e da família. No início, os pais ou responsáveis acompanham de perto e o tempo de permanência aumenta aos poucos, conforme a criança cria vínculo e segurança.",
+      a: "Conversamos antes com pais e cuidadores para entender a rotina da criança e alinhar expectativas. Cada adaptação é feita aos poucos e de forma individual, no ritmo da criança, podendo durar algumas semanas.",
     },
     {
       q: "Qual o valor da mensalidade?",

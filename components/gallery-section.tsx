@@ -54,8 +54,7 @@ export function GallerySection() {
                   className="aspect-4/3 w-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
 
-                {/* Degradê escuro no fundo para garantir leitura do texto */}
-                <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-black/80 via-black/30 to-transparent" />
 
                 <figcaption className="absolute inset-x-0 bottom-0 p-4 text-center text-sm font-medium text-white">
                   {photo.caption}
