@@ -327,8 +327,8 @@ export const FAQ_DATA = {
       a: "A partir de 19 meses até 5 anos (ou 6 anos completos a partir de 1º de abril, seguindo a data de corte do MEC para a Educação Infantil).",
     },
     {
-      q: "As turmas são divididas por idade como Maternal 1, 2 e 3 ou Jardim 1,2, e 3?",
-      a: "Não. Temos apenas duas turmas: o Maternal (19 meses a 3 anos) e o Jardim (4 a 5 anos). Essa convivência entre idades próximas evita comparações rígidas e traz muitos benefícios: os menores aprendem por imitação, enquanto os maiores desenvolvem empatia, paciência e senso de cuidado.",
+      q: "As turmas são divididas por idade como Infantil 1, 2, 3, 4 e 5?",
+      a: "Não. Temos apenas duas turmas: o Maternal (de 19 meses a 3 anos) e o Jardim (de 4 a 5 anos), sendo que a passagem entre os 3 e 4 anos é avaliada caso a caso, respeitando a maturidade de cada criança. Essa convivência entre idades próximas evita comparações rígidas e traz muitos benefícios: os menores aprendem por imitação, enquanto os maiores desenvolvem empatia, paciência e senso de cuidado.",
     },
     {
       q: "Como funciona a adaptação?",
